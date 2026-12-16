@@ -33,3 +33,29 @@ The first line of a caption is the stakes line, since Instagram shows about 125 
 
 - Shorter beats longer when it holds attention: cut anything that doesn't serve the four steps.
 - Facts and statistics in captions need a named source.
+
+## Retention and virality playbook (every new video, every account)
+
+Learned Dec 16, 2026 from Price Unfolded's 100–200 view ceiling and a look at what gets millions of views in its niche. Apply it on top of the story loop for Ek Shloka, TSS, Price Unfolded and Crisp Stories.
+
+**Before making anything: check the niche.** Look at what is getting views *now* for the topic (YouTube Shorts search, the big accounts' Instagram reels tabs) and how far each beat its creator's usual. Skip angles that dozens of copycat channels already post at ~1K views (e.g. "McDonald's is a landlord", "who keeps what of your $100"). Prefer the formats that break out:
+- **Cost vs price:** one tangible product built up piece by piece ("A Big Mac costs $5.29. Rip-off or not? Bottom bun, 5 cents…").
+- **Then vs now:** nostalgia or pop culture plus a comparison (1990 vs 2026 prices, Home Alone groceries).
+- **Fair or not?:** a relatable injustice that invites an opinion (bank fees, refunds).
+
+**Structure (the first 3 seconds decide everything):**
+1. **Never give the answer on frame one.** Open on the question with the answer slot visibly empty ("$ ??"). The cover is that same question frame.
+2. **Make the viewer commit:** "Lock in your guess" (sticker plus a short countdown). A viewer who guessed stays to check.
+3. **Head fake:** voice the obvious assumption ("It's just plastic, right?") so the real number lands as a surprise.
+4. **Reveal one piece every 2–3 seconds** with motion and a sound (pop, riser, hit). Keep the answer slot pulsing and hidden until the last 3–5 seconds.
+5. **Close with a judgment question** ("Rip-off or not?", "Fair or not?", "More expensive or not?") and "Comment below".
+6. **Send prompt to one named person** ("Send this to whoever's bringing the wine"), not "follow for more".
+7. **Rehook with the tease worded exactly** "Tomorrow's video on '<topic>'": "Tomorrow's video on" as a line, the topic in quotes on a tag below it.
+
+**Production rules:** 20–30 s; on-screen subtitles in 2–4 word chunks for sound-off viewers; nothing static for more than ~2 s; every figure from a named source in the caption; the caption's first line is the question plus the headline number.
+
+**Account notes:**
+- **Price Unfolded:** reference reels are `pu/18_lcbo_wine.mp4` … `pu/22_td_bank_fee.mp4` (Dec 17–21, 2026), rendered with `pu/render2.py` from `pu/scripts2.py`. Use Canadian, seasonal products.
+- **Ek Shloka:** the stakes line is the question; keep the verse's answer (the meaning) hidden until after the head fake, then the Sanskrit as the payoff. End with "Tomorrow's video on 'Gita X.Y: <life problem>'".
+- **TSS:** open on the money or style question ("$1,000 coat or $250 coat: can you tell?"), reveal the answer last, and end with a judgment question and "Tomorrow's video on '…'".
+- **Crisp Stories:** the hidden answer is the twist; plant the clue early and ask "Did you catch it?" at the end.
