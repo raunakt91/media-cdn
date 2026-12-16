@@ -299,8 +299,13 @@ def build(reel, preview=False):
             paste_c(im, em_small, W / 2, 520, scale=k)
             text_c(d, (W / 2, 800), end_b['send'], F_BLACK, 62, spacing=16)
             k2 = ease_back((tt - end_t - .5) / .4)
-            paste_c(im, tag(end_b['tease'], 46, fill=RED, fg=CREAM, angle=-2, pad=(28, 14)), W / 2, 1060, scale=k2)
-            text_c(d, (W / 2, 1220), 'Follow @price_unfolded', F_SEMI, 42, fill=SUB)
+            pre = "Tomorrow's video on "
+            if end_b['tease'].startswith(pre):
+                if k2 > 0: text_c(d, (W / 2, 1010), "Tomorrow's video on", F_BOLD, 46, fill=RED)
+                paste_c(im, tag(end_b['tease'][len(pre):], 54, fill=RED, fg=CREAM, angle=-2, pad=(30, 16)), W / 2, 1100, scale=k2)
+            else:
+                paste_c(im, tag(end_b['tease'], 46, fill=RED, fg=CREAM, angle=-2, pad=(28, 14)), W / 2, 1060, scale=k2)
+            text_c(d, (W / 2, 1240), 'Follow @price_unfolded', F_SEMI, 42, fill=SUB)
             text_c(d, (W / 2, 1420), reel['source'], F_REG, 26, fill=SUB)
         # chrome
         paste_c(im, ep, W - 120, 1780)
