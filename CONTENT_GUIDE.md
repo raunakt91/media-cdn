@@ -43,6 +43,13 @@ Learned Dec 16, 2026 from Price Unfolded's 100–200 view ceiling and a look at 
 - **Then vs now:** nostalgia or pop culture plus a comparison (1990 vs 2026 prices, Home Alone groceries).
 - **Fair or not?:** a relatable injustice that invites an opinion (bank fees, refunds).
 
+**Follow the winning format, but always add our own twist.** A straight copy looks generic and loses to the original creator. Every reel needs at least one thing the big accounts don't do; name it in the script notes before making the video. Twists that work:
+- **A different measuring stick:** minutes of minimum-wage work instead of dollars; cost per use; "what else that money buys".
+- **A local angle:** Canadian prices, the LCBO, Ontario rules, Toronto stores, rather than the US defaults everyone uses.
+- **A second reveal after the main one:** the fact that flips the conclusion ("but AWS makes most of the profit", "free if you keep $4,000 in").
+- **Our own look and voice:** each account keeps one consistent visual style (Price Unfolded: torn paper, yellow price tags, the item filling up in the product's shape). Never the stock look of the account being copied.
+- **A sharper or reversed question:** "Is it really more expensive?" when everyone else says "it's so expensive now".
+
 **Structure (the first 3 seconds decide everything):**
 1. **Never give the answer on frame one.** Open on the question with the answer slot visibly empty ("$ ??"). The cover is that same question frame.
 2. **Make the viewer commit:** "Lock in your guess" (sticker plus a short countdown). A viewer who guessed stays to check.
