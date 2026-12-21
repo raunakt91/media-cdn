@@ -18,7 +18,7 @@ def timeline(r):
         d = 1.35 if l["k"] == "turn" else dur(f"{B}/vo/{r['id']}_{i}.wav")
         L = dict(l); L.update(start=round(t, 3), dur=round(d, 3), vo=f"{B}/vo/{r['id']}_{i}.wav")
         out.append(L); t += d + 0.08
-    return out, t + 1.8
+    return out, t + 2.2
 
 # ---------- synth ----------
 def env(n, a=0.005, d=1.0):

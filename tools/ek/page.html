@@ -208,9 +208,9 @@ function renderAt(t){
  let big='';
  if(k==='fake'){big=l.strike.map((w,n)=>{const a=clamp((lp-n*0.18)/0.15);const s=clamp((lp-0.62-n*0.08)/0.12);return `<div><span class="strike-item" style="opacity:${a};transform:scale(${0.7+0.3*back(a)})">${w}<i style="width:${s*96}%"></i>${s>0.95?' <b style="color:#ff4d4d">✗</b>':''}</span></div>`}).join('')}
  if(k==='turn'){const a=back(lt/0.35);big=`<div class="turnflash" style="transform:scale(${0.5+0.5*a});opacity:${clamp(lt/0.2)}">${l.flash}</div>`}
- if(k==='reveal'&&D.hook!=='doors'){const reveals=L.filter(x=>x.k==='reveal'&&x.start<=t);big=reveals.map(r=>{const a=(t-r.start)/0.45;return `<div class="chip" style="transform:scale(${0.4+0.6*back(a)});opacity:${clamp(a*3)}">${r.word}</div>`}).join('')}
+ if(k==='reveal'&&D.hook!=='doors'){const reveals=L.filter(x=>x.k==='reveal'&&x.word&&x.start<=t);big=reveals.map(r=>{const a=(t-r.start)/0.45;return `<div class="chip" style="transform:scale(${0.4+0.6*back(a)});opacity:${clamp(a*3)}">${r.word}</div>`}).join('')}
  if(big!==curBig){$('#big').innerHTML=big;curBig=big}
- $('#big').style.top=(D.hook==='doors'&&k==='turn')?'250px':(k==='reveal'?'1000px':'640px');
+ $('#big').style.top=(D.hook==='doors'&&k==='turn')?'250px':(k==='reveal'?'940px':'640px');
  /* sanskrit */
  const sk=$('#sk');const SK=L[idx('sk')];
  if(k==='sk'){if(!curSk){const ws=SK.sa.split(' ');let mid=1,best=1e9;for(let m=1;m<ws.length;m++){const v=Math.max(ws.slice(0,m).join(' ').length,ws.slice(m).join(' ').length);if(v<best){best=v;mid=m}}const rows=ws.length>2?[ws.slice(0,mid),ws.slice(mid)]:[ws];const mx=Math.max(...rows.map(r=>r.join(' ').length));

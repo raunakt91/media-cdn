@@ -1,0 +1,86 @@
+{
+ "id": "28_gita_3_8",
+ "date": "2026-12-25",
+ "verse": "3.8",
+ "hook": "notifs",
+ "clock": "11:47",
+ "notifs": [
+  {
+   "icon": "⏰",
+   "title": "रिमाइंडर",
+   "text": "काम शुरू करो · 7वीं बार टाला"
+  },
+  {
+   "icon": "📱",
+   "title": "Reels",
+   "text": "बस एक और…"
+  }
+ ],
+ "hookText": "बाद में याद दिलाएँ?",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "सातवीं बार… 'बाद में याद दिलाएँ।' और फिर एक रील।",
+   "en": "Seventh time… 'Remind me later.' And then one more reel."
+  },
+  {
+   "k": "q",
+   "hi": "कल से पक्का? कृष्ण का जवाब सोचिए।",
+   "en": "From tomorrow, for sure? Guess Krishna's answer."
+  },
+  {
+   "k": "fake",
+   "hi": "हमें लगता है: पहले मूड बने, फिर काम।",
+   "en": "We think: first the mood, then the work.",
+   "strike": [
+    "पहले मूड बने"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर कृष्ण सीधा कहते हैं।",
+   "en": "But Krishna puts it plainly."
+  },
+  {
+   "k": "reveal",
+   "hi": "जो आपका कर्तव्य है, वो करो।",
+   "en": "Do the work that is your duty.",
+   "word": "अपना कर्तव्य करो"
+  },
+  {
+   "k": "reveal",
+   "hi": "न करने से, करना श्रेष्ठ है।",
+   "en": "Doing is better than not doing.",
+   "word": "करना > न करना"
+  },
+  {
+   "k": "reveal",
+   "hi": "कर्म के बिना तो शरीर भी नहीं चलता।",
+   "en": "Without action, even the body can't keep going.",
+   "word": ""
+  },
+  {
+   "k": "sk",
+   "sa": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः",
+   "tr": "niyataṁ kuru karma tvaṁ karma jyāyo hy akarmaṇaḥ",
+   "hi": "तुम अपना नियत कर्म करो; कर्म न करने से कर्म करना श्रेष्ठ है।",
+   "en": "Do your prescribed duty; action is better than inaction."
+  },
+  {
+   "k": "end",
+   "hi": "आप क्या 'कल' पर टाल रहे हैं?",
+   "en": "What are you pushing to 'tomorrow'?",
+   "send": "यह उस दोस्त को भेजें जो कहता है 'कल से पक्का'।",
+   "send_en": "Send this to the friend who says 'from tomorrow, for sure'.",
+   "tease": "कल का वीडियो: 'बुरी ख़बर आए, तो?'",
+   "tease_en": "Tomorrow's video: 'When bad news comes'"
+  }
+ ],
+ "flash": "कृष्ण का जवाब<br>सीधा है",
+ "slot": "अपना कर्तव्य करो",
+ "opts": [
+  "📚 पढ़ाई",
+  "🏠 घर का काम",
+  "💼 ऑफ़िस"
+ ]
+}
