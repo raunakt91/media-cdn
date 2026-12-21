@@ -1,0 +1,66 @@
+{
+ "id": "24_gita_2_40",
+ "date": "2026-12-22",
+ "verse": "2.40",
+ "hook": "streak",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "फिर से Day 1. पिछली बार भी यहीं से शुरू किया था।",
+   "en": "Day 1. Again. You started right here last time too."
+  },
+  {
+   "k": "q",
+   "hi": "तो क्या पिछली सारी मेहनत बेकार गई? कृष्ण का जवाब सोचिए।",
+   "en": "So was all that effort wasted? Guess Krishna's answer."
+  },
+  {
+   "k": "fake",
+   "hi": "हमें लगता है: सिलसिला टूटा, तो सब ज़ीरो।",
+   "en": "We think: the streak broke, so it's all back to zero.",
+   "strike": [
+    "सब ज़ीरो"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर कृष्ण का हिसाब अलग है।",
+   "en": "But Krishna keeps count differently."
+  },
+  {
+   "k": "reveal",
+   "hi": "इस रास्ते पर कोई भी कोशिश नष्ट नहीं होती।",
+   "en": "On this path, no effort is ever lost.",
+   "word": "कोई कोशिश व्यर्थ नहीं"
+  },
+  {
+   "k": "reveal",
+   "hi": "और थोड़ा-सा भी, बड़े डर से बचा लेता है।",
+   "en": "And even a little of it protects you from great fear.",
+   "word": "थोड़ा-सा भी काफ़ी"
+  },
+  {
+   "k": "sk",
+   "sa": "स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्",
+   "tr": "sv-alpam apy asya dharmasya trāyate mahato bhayāt",
+   "hi": "इस धर्म का थोड़ा-सा पालन भी बड़े भय से बचा लेता है।",
+   "en": "Even a little of this dharma protects from great fear."
+  },
+  {
+   "k": "end",
+   "hi": "आप कौन-सा Day 1 फिर से शुरू करेंगे?",
+   "en": "Which Day 1 are you starting again?",
+   "send": "यह उसे भेजें जो फिर से शुरुआत कर रहा है।",
+   "send_en": "Send this to someone starting over.",
+   "tease": "कल का वीडियो: '7 घंटे स्क्रीन टाइम'",
+   "tease_en": "Tomorrow's video on '7 hours of screen time'"
+  }
+ ],
+ "flash": "कृष्ण का हिसाब<br>अलग है",
+ "slot": "कोई कोशिश व्यर्थ नहीं",
+ "opts": [
+  "🙏 पूजा",
+  "📿 जप",
+  "📖 गीता-पाठ"
+ ]
+}

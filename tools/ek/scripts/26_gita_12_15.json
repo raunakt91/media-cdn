@@ -1,0 +1,65 @@
+{
+ "id": "26_gita_12_15",
+ "date": "2026-12-24",
+ "verse": "12.15",
+ "hook": "chat",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "किसी ने बस एक बात कही… और पूरा दिन ख़राब।",
+   "en": "Someone said just one thing… and the whole day was ruined."
+  },
+  {
+   "k": "q",
+   "hi": "ऐसे में कृष्ण किसे 'मुझे प्रिय' कहते हैं? अंदाज़ा लगाइए।",
+   "en": "So who does Krishna call 'dear to Me'? Guess."
+  },
+  {
+   "k": "fake",
+   "hi": "हमें लगता है: जो पलटकर करारा जवाब दे।",
+   "en": "We think: the one with the perfect comeback.",
+   "strike": [
+    "करारा जवाब"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर कृष्ण की कसौटी कुछ और है।",
+   "en": "But Krishna's test is something else."
+  },
+  {
+   "k": "reveal",
+   "hi": "जिससे दुनिया परेशान न हो…",
+   "en": "The one who doesn't disturb the world…",
+   "word": "दुनिया उनसे परेशान नहीं"
+  },
+  {
+   "k": "reveal",
+   "hi": "और जो दुनिया से परेशान न हो। वही मुझे प्रिय है।",
+   "en": "and isn't disturbed by the world. That one is dear to Me.",
+   "word": "वे दुनिया से परेशान नहीं"
+  },
+  {
+   "k": "sk",
+   "sa": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः",
+   "tr": "yasmān nodvijate loko lokān nodvijate ca yaḥ",
+   "hi": "जिससे लोग उद्विग्न नहीं होते, और जो लोगों से उद्विग्न नहीं होता।",
+   "en": "One by whom people are not disturbed, and who is not disturbed by people."
+  },
+  {
+   "k": "end",
+   "hi": "क्या आप उस एक बात को आज जाने दे सकते हैं? हाँ या ना?",
+   "en": "Can you let that one remark go today? Yes or no?",
+   "send": "यह उसे भेजें जो एक बात दिल पर ले लेता है।",
+   "send_en": "Send this to someone who takes one remark to heart.",
+   "tease": "कल का वीडियो: 'सब आगे निकल गए?'",
+   "tease_en": "Tomorrow's video on 'Everyone's ahead of me?'"
+  }
+ ],
+ "flash": "कसौटी<br>कुछ और है",
+ "slot": "न परेशान करे, न हो",
+ "opts": [
+  "हाँ 🙌",
+  "ना 😔"
+ ]
+}

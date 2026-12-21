@@ -21,6 +21,8 @@ The first line of a caption is the stakes line, since Instagram shows about 125 
 
 ## Ek Shloka
 
+- **Current format (from Dec 20, 2026):** an everyday problem on a phone screen, Krishna's answer hidden as "??", a head fake, the reveal, then the Sanskrit half-verse. Built with `tools/ek` (see its README); what's working is tracked in `tools/ek/LEARNINGS.md`.
+
 - **Video format:** narrate the verse's *meaning* in simple Hindi first (stakes, question, twist, meaning). Then close with a short bridge ("सुनिए, श्रीकृष्ण के अपने शब्दों में…") and the original Sanskrit recitation of one line or half-verse as the signature ending. Don't open with a long Sanskrit recitation. Keep the Sanskrit on screen while it's recited. `ek/14_gita_6_6_story.mp4` (Dec 11, 2026) is the reference reel; it was posted as a one-reel test of this format.
 - **Voice:** Hindi narration must be a native Hindi voice, never an English or Western-accented voice speaking Hindi.
 - **Captions:** Hindi line, then English line, for each step. Keep the Sanskrit, transliteration, Hindi and English meaning, a "send this to…" line, and the line `📖 श्रीमद्भगवद्गीता X.Y · Bhagavad Gita X.Y`. The poster uses "Bhagavad Gita X.Y" to avoid posting the same reel twice, so never remove it.

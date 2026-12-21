@@ -1,0 +1,77 @@
+{
+ "id": "23_gita_16_21",
+ "date": "2026-12-21",
+ "verse": "16.21",
+ "hook": "doors",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "श्रीकृष्ण ने 3 दरवाज़े बताए हैं, जो इंसान को अंदर से ख़त्म कर देते हैं।",
+   "en": "Krishna named 3 doors that destroy a person from within."
+  },
+  {
+   "k": "q",
+   "hi": "स्क्रॉल करने से पहले अंदाज़ा लगाइए… कौन-से 3?",
+   "en": "Before you scroll, guess: which 3?"
+  },
+  {
+   "k": "fake",
+   "hi": "ज़्यादातर लोग कहेंगे: ग़रीबी, बीमारी, बुरे लोग।",
+   "en": "Most people would say: poverty, illness, bad people.",
+   "strike": [
+    "ग़रीबी",
+    "बीमारी",
+    "बुरे लोग"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर कृष्ण के तीनों दरवाज़े बाहर नहीं… हमारे अंदर हैं।",
+   "en": "But Krishna's three doors aren't outside. They're inside us."
+  },
+  {
+   "k": "reveal",
+   "hi": "पहला: काम, यानी कभी न भरने वाली चाह।",
+   "en": "One: kāma, desire that is never satisfied.",
+   "word": "काम",
+   "n": 1
+  },
+  {
+   "k": "reveal",
+   "hi": "दूसरा: क्रोध।",
+   "en": "Two: krodha, anger.",
+   "word": "क्रोध",
+   "n": 2
+  },
+  {
+   "k": "reveal",
+   "hi": "तीसरा: लोभ, यानी लालच।",
+   "en": "Three: lobha, greed.",
+   "word": "लोभ",
+   "n": 3
+  },
+  {
+   "k": "sk",
+   "sa": "कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्",
+   "tr": "kāmaḥ krodhas tathā lobhas tasmād etat trayaṁ tyajet",
+   "hi": "काम, क्रोध और लोभ: इसलिए इन तीनों को छोड़ दो।",
+   "en": "Desire, anger and greed: so give up these three."
+  },
+  {
+   "k": "end",
+   "hi": "आपके लिए सबसे मुश्किल दरवाज़ा कौन-सा है? 1, 2 या 3?",
+   "en": "Which door is hardest for you? 1, 2 or 3?",
+   "send": "यह उसे भेजें जिसे आज बहुत ग़ुस्सा आया।",
+   "send_en": "Send this to someone who got really angry today.",
+   "tease": "कल का वीडियो: 'फिर से Day 1?'",
+   "tease_en": "Tomorrow's video on 'Back to Day 1?'"
+  }
+ ],
+ "flash": "बाहर नहीं…<br>अंदर!",
+ "slot": "काम · क्रोध · लोभ",
+ "opts": [
+  "1 · काम",
+  "2 · क्रोध",
+  "3 · लोभ"
+ ]
+}

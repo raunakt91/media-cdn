@@ -1,0 +1,67 @@
+{
+ "id": "25_gita_6_17",
+ "date": "2026-12-23",
+ "verse": "6.17",
+ "hook": "screentime",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "स्क्रीन टाइम: 7 घंटे 42 मिनट। और नींद? सिर्फ़ 5 घंटे।",
+   "en": "Screen time: 7h 42m. Sleep? Just 5 hours."
+  },
+  {
+   "k": "q",
+   "hi": "कृष्ण इसका क्या इलाज बताते हैं? अंदाज़ा लगाइए।",
+   "en": "What's Krishna's fix? Take a guess."
+  },
+  {
+   "k": "fake",
+   "hi": "आप सोच रहे होंगे: फ़ोन फेंको, सब त्यागो, हिमालय जाओ।",
+   "en": "You're thinking: throw the phone, give up everything, go to the Himalayas.",
+   "strike": [
+    "फ़ोन फेंको",
+    "सब त्यागो"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर गीता कहती है: न बहुत ज़्यादा, न बहुत कम।",
+   "en": "But the Gita says: not too much, not too little."
+  },
+  {
+   "k": "reveal",
+   "hi": "सधा हुआ खाना, सधा हुआ आराम, सधा हुआ काम, सधी हुई नींद।",
+   "en": "Balanced eating, rest, work and sleep.",
+   "word": "संतुलन"
+  },
+  {
+   "k": "reveal",
+   "hi": "ऐसे इंसान के लिए योग, दुःख मिटा देता है।",
+   "en": "For such a person, yoga ends sorrow.",
+   "word": "दुःख का अंत"
+  },
+  {
+   "k": "sk",
+   "sa": "युक्तस्वप्नावबोधस्य योगो भवति दुःखहा",
+   "tr": "yukta-svapnāvabodhasya yogo bhavati duḥkha-hā",
+   "hi": "जिसका सोना-जागना संतुलित है, उसका योग दुःखों का नाश करता है।",
+   "en": "For one balanced in sleep and waking, yoga destroys sorrow."
+  },
+  {
+   "k": "end",
+   "hi": "आपका आज का स्क्रीन टाइम कितना है? सच-सच बताइए।",
+   "en": "What's your screen time today? Be honest.",
+   "send": "यह उसे भेजें जो रात 2 बजे भी ऑनलाइन रहता है।",
+   "send_en": "Send this to the friend who's still online at 2 a.m.",
+   "tease": "कल का वीडियो: 'एक बात, पूरा दिन ख़राब'",
+   "tease_en": "Tomorrow's video on 'One remark, whole day ruined'"
+  }
+ ],
+ "flash": "न बहुत ज़्यादा,<br>न बहुत कम",
+ "slot": "संतुलन",
+ "opts": [
+  "2 घंटे से कम",
+  "2-5 घंटे",
+  "5+ घंटे"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "27_gita_3_35",
+ "date": "2026-12-25",
+ "verse": "3.35",
+ "hook": "stories",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "किसी की शादी, किसी का प्रमोशन, किसी का नया घर… और आप?",
+   "en": "Someone's wedding, someone's promotion, someone's new home… and you?"
+  },
+  {
+   "k": "q",
+   "hi": "क्या आप सच में पीछे रह गए? कृष्ण का जवाब सोचिए।",
+   "en": "Are you really behind? Guess Krishna's answer."
+  },
+  {
+   "k": "fake",
+   "hi": "हमें लगता है: और तेज़ भागो, उनके जैसा बनो।",
+   "en": "We think: run faster, become like them.",
+   "strike": [
+    "उनके जैसा बनो"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर कृष्ण उल्टा कहते हैं।",
+   "en": "But Krishna says the opposite."
+  },
+  {
+   "k": "reveal",
+   "hi": "दूसरे का धर्म, चाहे कितनी भी अच्छी तरह निभाया जाए…",
+   "en": "Someone else's duty, however well it's done…",
+   "word": "उनका धर्म"
+  },
+  {
+   "k": "reveal",
+   "hi": "उससे आपका अपना धर्म बेहतर है, कमियों के साथ भी।",
+   "en": "your own is better, flaws and all.",
+   "word": "आपका अपना धर्म"
+  },
+  {
+   "k": "sk",
+   "sa": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्",
+   "tr": "śreyān sva-dharmo viguṇaḥ para-dharmāt sv-anuṣṭhitāt",
+   "hi": "अपना धर्म, कमियों के साथ भी, दूसरे के अच्छी तरह निभाए धर्म से श्रेष्ठ है।",
+   "en": "One's own duty, even imperfect, is better than another's duty done well."
+  },
+  {
+   "k": "end",
+   "hi": "करियर, शादी या पैसा: आप सबसे ज़्यादा किसमें तुलना करते हैं?",
+   "en": "Career, marriage or money: where do you compare most?",
+   "send": "यह उस दोस्त को भेजें जो ख़ुद को पीछे समझता है।",
+   "send_en": "Send this to the friend who thinks they're behind.",
+   "tease": "रोज़ एक श्लोक · फ़ॉलो करें",
+   "tease_en": "One verse a day · Follow"
+  }
+ ],
+ "flash": "कृष्ण कहते हैं<br>उल्टा!",
+ "slot": "आपका अपना धर्म",
+ "opts": [
+  "करियर",
+  "शादी",
+  "पैसा"
+ ]
+}
