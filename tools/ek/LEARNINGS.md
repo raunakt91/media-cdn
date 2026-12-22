@@ -21,3 +21,15 @@
 - TEASED, MUST BUILD NEXT: Dec 26 = "बुरी ख़बर आए, तो?" (when bad news comes). Planned verse: Gita 2.56 (duḥkheṣv anudvigna-manāḥ, steady in sorrow). Frame it as an everyday bad-news moment (a call or message), not a promise that pain goes away.
 - TEST NEXT: compare 16.21 vs 24 (2.40) vs 25 (6.17) at 48 h for hold %; if the phone hooks don't beat 25% hold, try opening on the spoken question itself in the first 2 s ("क्या पिछली मेहनत बेकार गई?") with the phone as backdrop. Try one money/family-pressure topic per week (best sharer).
 - Last number used: 28.
+
+## 2026-12-22: run 2 (ek-maker)
+- Data (lifetime, pulled 18:25 UTC): 26 media. 6.17 "screen time 7h 42m / sleep 5h" (33 s, ~5 h old): 9 views, avg watch 16.2 s = 49% hold (best ever, double the old ~24%), 2 comments (first comments in weeks). Tiny sample, but the signal is strong.
+- 2.40 "फिर से Day 1" streak hook (26 s, ~17 h): 54 views, avg 3.6 s = 14% hold (worst ever). The streak hook loses people in the first 4 s. 16.21 "3 doors" (31 s, ~38 h): 106 views, 6.2 s (20%), 1 like, 0 shares; the list hook stalls at the test pool like the old format.
+- Old best unchanged: 2.22 grief 128 views/8.9 s; 9.22 money 125/4 shares; 2.48 mood swings 122/5 shares; 3.21 unseen 124/9.1 s/2 saves. Still 0 views (held back): 4.8 (Dec 12), 2.63 (Dec 10). English-only Dec 1–7 reels: 1–2 views.
+- Read: what held was a hook of hard, specific numbers about the viewer's own day (7h 42m vs 5 h sleep), shown on the phone and spoken at once. Generic "again/streak" and "3 doors/list" openings lose people. Length doesn't explain it: the 33 s reel held best, the 26 s reel worst.
+- KEEP: phone + notifs hook, "??" slot, native voices, specific send line, 25–28 s target.
+- CHANGE: every hook now opens on one concrete, specific detail on the phone (a number, a quoted message, a named sender), not a statement or a list. Hook voice line kept to ~3 s, so "??" is on screen by ~5 s (29 lands at 5 s). Stop using the `streak` hook.
+- BUILT: 29_gita_2_56 (Dec 26): bad news. HR "हमें खेद है…" email plus Mom "कोई ख़बर?". Head fake "break down or feel nothing", answer "a third way: a mind not shaken in sorrow". 26.5 s. Accuracy review PASS. Applied its tweaks: reveal 2 now includes rāga (attachment), "steady wisdom" not "steady mind"; context line in caption.
+- TEASED, MUST BUILD NEXT: Dec 27 = "रिश्तेदारों के ताने, तो?" (when relatives taunt you). Candidate verse: Gita 12.18–19 (samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ, the same in honour and dishonour) or 6.7/6.9; check accuracy. Hook: a specific family-group chat message with a number (e.g. "शर्मा जी का बेटा: package 24 LPA").
+- TEST NEXT: re-check 6.17 at 48 h. If the hold stays above 35%, copy its structure (two contrasting numbers) for 2 of the next 3 reels. Watch whether 29's quoted-message hook beats 25%.
+- Last number used: 29.

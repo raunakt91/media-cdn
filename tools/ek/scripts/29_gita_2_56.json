@@ -1,0 +1,81 @@
+{
+ "id": "29_gita_2_56",
+ "date": "2026-12-26",
+ "verse": "2.56",
+ "hook": "notifs",
+ "clock": "9:12",
+ "notifs": [
+  {
+   "icon": "📧",
+   "title": "HR",
+   "text": "हमें खेद है, आपका चयन नहीं हुआ…"
+  },
+  {
+   "icon": "💬",
+   "title": "मम्मी",
+   "text": "बेटा, कोई ख़बर आई?"
+  }
+ ],
+ "hookText": "अब क्या?",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "'हमें खेद है…' और तभी मम्मी: 'कोई ख़बर?'",
+   "en": "'We regret to inform you…' Then Mom: 'Any news?'"
+  },
+  {
+   "k": "q",
+   "hi": "ऐसे पल में कृष्ण क्या कहते हैं? सोचिए।",
+   "en": "What does Krishna say in a moment like this? Guess."
+  },
+  {
+   "k": "fake",
+   "hi": "हमें लगता है: या तो टूट जाओ, या कुछ महसूस ही मत करो।",
+   "en": "We think: either break down, or feel nothing at all.",
+   "strike": [
+    "टूट जाओ",
+    "कुछ महसूस मत करो"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर कृष्ण तीसरी बात कहते हैं।",
+   "en": "But Krishna names a third way."
+  },
+  {
+   "k": "reveal",
+   "hi": "दुःख आए, तो भी मन डगमगाए नहीं।",
+   "en": "When sorrow comes, the mind doesn't get shaken.",
+   "word": "दुःख में अडिग मन"
+  },
+  {
+   "k": "reveal",
+   "hi": "राग, डर और ग़ुस्से से आज़ाद, वही स्थिर बुद्धि है।",
+   "en": "Free of attachment, fear and anger: that is steady wisdom.",
+   "word": "स्थिर बुद्धि"
+  },
+  {
+   "k": "sk",
+   "sa": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः",
+   "tr": "duḥkheṣv anudvigna-manāḥ sukheṣu vigata-spṛhaḥ",
+   "hi": "जिसका मन दुःखों में उद्विग्न नहीं होता और सुखों में जिसकी लालसा नहीं रहती।",
+   "en": "One whose mind is not shaken in sorrow, and who has no craving for pleasures."
+  },
+  {
+   "k": "end",
+   "hi": "आपकी आख़िरी बुरी ख़बर क्या थी?",
+   "en": "What was your last piece of bad news?",
+   "send": "यह उसे भेजें जो अभी किसी जवाब का इंतज़ार कर रहा है।",
+   "send_en": "Send this to someone waiting on a result right now.",
+   "tease": "कल का वीडियो: 'रिश्तेदारों के ताने, तो?'",
+   "tease_en": "Tomorrow's video: 'When relatives taunt you'"
+  }
+ ],
+ "flash": "कृष्ण की<br>तीसरी बात",
+ "slot": "दुःख में अडिग मन",
+ "opts": [
+  "💼 नौकरी",
+  "📝 रिज़ल्ट",
+  "🏠 घर से"
+ ]
+}
