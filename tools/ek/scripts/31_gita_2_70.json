@@ -1,0 +1,81 @@
+{
+ "id": "31_gita_2_70",
+ "date": "2026-12-28",
+ "verse": "2.70",
+ "hook": "notifs",
+ "clock": "10:10",
+ "notifs": [
+  {
+   "icon": "🛍️",
+   "title": "सेल",
+   "text": "नया फ़ोन लॉन्च: ₹79,900 · EMI सिर्फ़ ₹3,329/माह"
+  },
+  {
+   "icon": "🖼️",
+   "title": "यादें · 1 साल पहले",
+   "text": "'नया फ़ोन आ गया! 🎉'"
+  }
+ ],
+ "hookText": "फिर से?",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "नया फ़ोन लॉन्च। और आपका? बस एक साल पुराना।",
+   "en": "New phone launched. And yours? Just one year old."
+  },
+  {
+   "k": "q",
+   "hi": "तो सुकून कब मिलेगा? सोचिए।",
+   "en": "So when does peace come? Guess."
+  },
+  {
+   "k": "fake",
+   "hi": "हमें लगता है: बस ये वाला मिल जाए, फिर सुकून।",
+   "en": "We think: just get this one, then peace.",
+   "strike": [
+    "ये वाला मिल जाए",
+    "फिर सुकून"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर कृष्ण समुद्र की बात करते हैं।",
+   "en": "But Krishna talks about the ocean."
+  },
+  {
+   "k": "reveal",
+   "hi": "नदियाँ आती रहें, पर समुद्र अडिग रहता है।",
+   "en": "Rivers keep coming in, yet the ocean stays unmoved.",
+   "word": "समुद्र जैसा मन"
+  },
+  {
+   "k": "reveal",
+   "hi": "इच्छाएँ ऐसे ही जिसमें समा जाएँ, शांति उसे मिलती है।",
+   "en": "One into whom desires enter like that finds peace.",
+   "word": "शांति"
+  },
+  {
+   "k": "sk",
+   "sa": "तद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी",
+   "tr": "tadvat kāmā yaṁ praviśanti sarve sa śāntim āpnoti na kāma-kāmī",
+   "hi": "उसी प्रकार जिसमें सब कामनाएँ समा जाती हैं, वही शांति पाता है, कामनाओं को चाहने वाला नहीं।",
+   "en": "Likewise, one into whom all desires enter attains peace, not one who craves desires."
+  },
+  {
+   "k": "end",
+   "hi": "आपकी अगली 'बस ये वाली' चीज़ क्या है?",
+   "en": "What's your next 'just this one' thing?",
+   "send": "यह उस दोस्त को भेजें जिसका कार्ट कभी ख़ाली नहीं होता।",
+   "send_en": "Send this to the friend whose cart is never empty.",
+   "tease": "कल का वीडियो: 'रात 11 बजे बॉस का मैसेज, तो?'",
+   "tease_en": "Tomorrow's video: 'Boss texts at 11 p.m.?'"
+  }
+ ],
+ "flash": "कृष्ण का<br>समुद्र वाला जवाब",
+ "slot": "समुद्र जैसा मन",
+ "opts": [
+  "📱 फ़ोन",
+  "🚗 गाड़ी",
+  "👟 जूते"
+ ]
+}

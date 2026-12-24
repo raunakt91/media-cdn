@@ -1,0 +1,81 @@
+{
+ "id": "30_gita_12_18",
+ "date": "2026-12-27",
+ "verse": "12.18",
+ "hook": "notifs",
+ "clock": "8:05",
+ "notifs": [
+  {
+   "icon": "💬",
+   "title": "फ़ैमिली ग्रुप · मौसी",
+   "text": "शर्मा जी के बेटे का package: 24 LPA 🎉"
+  },
+  {
+   "icon": "💬",
+   "title": "फ़ैमिली ग्रुप · चाचा",
+   "text": "और तुम्हारा कब होगा?"
+  }
+ ],
+ "hookText": "अब क्या कहें?",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "'शर्मा जी के बेटे का पैकेज, 24 लाख।' और तुम्हारा?",
+   "en": "'Sharma ji's son's package: 24 lakh.' And yours?"
+  },
+  {
+   "k": "q",
+   "hi": "ऐसे ताने पर गीता क्या सिखाती है? सोचिए।",
+   "en": "What does the Gita teach about a taunt like this? Guess."
+  },
+  {
+   "k": "fake",
+   "hi": "हमें लगता है: या तो करारा जवाब दो, या अंदर ही अंदर कुढ़ते रहो।",
+   "en": "We think: either hit back hard, or stew inside.",
+   "strike": [
+    "करारा जवाब दो",
+    "अंदर ही अंदर कुढ़ते रहो"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर गीता कुछ और कहती है।",
+   "en": "But the Gita says something else."
+  },
+  {
+   "k": "reveal",
+   "hi": "सम्मान मिले या ताना, मन एक जैसा रहे।",
+   "en": "Respect or taunt, the mind stays the same.",
+   "word": "मान-अपमान में सम"
+  },
+  {
+   "k": "reveal",
+   "hi": "मित्र हो या विरोधी, सबके प्रति मन सम रहे।",
+   "en": "Friend or foe, the mind stays even towards both.",
+   "word": "सम भाव"
+  },
+  {
+   "k": "sk",
+   "sa": "समः शत्रौ च मित्रे च तथा मानापमानयोः",
+   "tr": "samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ",
+   "hi": "जो शत्रु और मित्र में, तथा मान और अपमान में सम रहता है।",
+   "en": "One who is the same towards foe and friend, and in honour and dishonour."
+  },
+  {
+   "k": "end",
+   "hi": "आपको सबसे ज़्यादा कौन-सा ताना सुनना पड़ता है?",
+   "en": "Which taunt do you hear the most?",
+   "send": "यह उस दोस्त को भेजें जो हर फ़ैमिली फ़ंक्शन से पहले घबराता है।",
+   "send_en": "Send this to the friend who dreads every family function.",
+   "tease": "कल का वीडियो: 'नया फ़ोन आया, और अपना पुराना लगने लगा?'",
+   "tease_en": "Tomorrow's video: 'A new phone launched, and yours suddenly feels old?'"
+  }
+ ],
+ "flash": "पर गीता<br>कुछ और कहती है",
+ "slot": "मान-अपमान में सम",
+ "opts": [
+  "💼 नौकरी",
+  "💍 शादी",
+  "💰 सैलरी"
+ ]
+}
