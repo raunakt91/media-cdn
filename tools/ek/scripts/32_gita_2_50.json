@@ -1,0 +1,81 @@
+{
+ "id": "32_gita_2_50",
+ "date": "2026-12-29",
+ "verse": "2.50",
+ "hook": "notifs",
+ "clock": "23:04",
+ "notifs": [
+  {
+   "icon": "💼",
+   "title": "बॉस",
+   "text": "कल सुबह 9 बजे तक रिपोर्ट चाहिए।"
+  },
+  {
+   "icon": "⏰",
+   "title": "अलार्म",
+   "text": "सुबह 6:30 · 7 घंटे 26 मिनट बाकी"
+  }
+ ],
+ "hookText": "अभी?",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "सुनो। रात 11 बजे, बॉस: कल सुबह तक चाहिए।",
+   "en": "Listen. 11 p.m., the boss: 'Need it by morning.'"
+  },
+  {
+   "k": "q",
+   "hi": "अब क्या करोगे? सोचो।",
+   "en": "Now what will you do? Think."
+  },
+  {
+   "k": "fake",
+   "hi": "हम सोचते हैं: या घबराकर रात भर जागो, या चिढ़कर जैसे-तैसे निपटा दो।",
+   "en": "We think: either panic all night, or rush it through in irritation.",
+   "strike": [
+    "घबराकर",
+    "जैसे-तैसे"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर कृष्ण तीसरा रास्ता बताते हैं।",
+   "en": "But Krishna shows a third way."
+  },
+  {
+   "k": "reveal",
+   "hi": "नतीजे की घबराहट छोड़ो, सम मन से, ध्यान से काम करो।",
+   "en": "Drop the panic over the outcome; work with an even mind and full attention.",
+   "word": "सम मन"
+  },
+  {
+   "k": "reveal",
+   "hi": "कृष्ण कहते हैं: समत्व ही योग है, और यही योग कर्मों में कुशलता।",
+   "en": "Krishna says: evenness is yoga, and this yoga is skill in action.",
+   "word": "कर्मों में कुशलता"
+  },
+  {
+   "k": "sk",
+   "sa": "तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्",
+   "tr": "tasmād yogāya yujyasva yogaḥ karmasu kauśalam",
+   "hi": "इसलिए तू समत्वरूप योग में लग जा; यह समत्वरूप योग ही कर्मों में कुशलता है।",
+   "en": "Therefore devote yourself to yoga (of evenness); this yoga is skill in action."
+  },
+  {
+   "k": "end",
+   "hi": "आज रात तुम्हारा मन किस तरफ़ है?",
+   "en": "Which way is your mind leaning tonight?",
+   "send": "यह उस दोस्त को भेजें जिसका दिमाग़ रात को भी ऑफ़िस में रहता है।",
+   "send_en": "Send this to the friend whose mind stays at the office even at night.",
+   "tease": "कल का वीडियो: 'मैसेज seen, पर जवाब नहीं, तो?'",
+   "tease_en": "Tomorrow's video: 'Seen, but no reply?'"
+  }
+ ],
+ "flash": "कृष्ण का<br>तीसरा रास्ता",
+ "slot": "कर्मों में कुशलता",
+ "opts": [
+  "😰 घबराहट",
+  "😤 चिढ़",
+  "🧘 सम मन"
+ ]
+}

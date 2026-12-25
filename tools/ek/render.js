@@ -22,13 +22,14 @@ const [, , dataPath, audioPath, outPath, onlyFrames] = process.argv;
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-i', audioPath,
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-c:a', 'aac', '-b:a', '160k',
     '-shortest', '-movflags', '+faststart', outPath], { stdio: ['pipe', 'inherit', 'inherit'] });
-  for (let f = 0; f < N; f++) {
+  let ffDone = false; ff.on('close', () => { ffDone = true; }); ff.stdin.on('error', () => {}); // -shortest may end ffmpeg a few frames early
+  for (let f = 0; f < N && !ffDone; f++) {
     await page.evaluate(t => window.renderAt(t), f / FPS);
     const buf = await page.screenshot({ type: 'jpeg', quality: 90 });
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
   }
   ff.stdin.end();
-  await new Promise(r => ff.on('close', r));
+  if (!ffDone) await new Promise(r => ff.on('close', r));
   await browser.close();
   console.log('wrote', outPath, N, 'frames');
 })();
