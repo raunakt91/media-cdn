@@ -75,29 +75,35 @@ const back=x=>{x=clamp(x);const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.
 let D=null;
 
 /* ---------- diorama (paper-cut night ghat) ---------- */
+const LOOKS={
+ night:{sky:'<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0a2a"/><stop offset=".45" stop-color="#2a1650"/><stop offset=".62" stop-color="#6b2d5c"/><stop offset=".72" stop-color="#c2564a"/><stop offset="1" stop-color="#1a0d24"/></linearGradient>',
+  riv:'<linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2a55"/><stop offset="1" stop-color="#0d0a22"/></linearGradient>',far:'#3a1f4f',mid:'#2b1640',ghat:'#3b2233',step:'#4b2c3f',temple:'#24123a',stars:90},
+ dawn:{sky:'<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2a3f"/><stop offset=".38" stop-color="#2f6b7a"/><stop offset=".58" stop-color="#e59a6b"/><stop offset=".7" stop-color="#ffd59a"/><stop offset="1" stop-color="#16283a"/></linearGradient>',
+  riv:'<linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98c62"/><stop offset=".5" stop-color="#355e6e"/><stop offset="1" stop-color="#0c1c2a"/></linearGradient>',far:'#2c4a5c',mid:'#1f3a4a',ghat:'#4a3a2e',step:'#5c4838',temple:'#1b3242',stars:18}};
+let LOOK=LOOKS.night;
 function buildDio(){
- const s=$('#dio');let h='';
+ const s=$('#dio');let h='';LOOK=LOOKS[D.look]||LOOKS.night;
  h+=`<defs>
- <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0a2a"/><stop offset=".45" stop-color="#2a1650"/><stop offset=".62" stop-color="#6b2d5c"/><stop offset=".72" stop-color="#c2564a"/><stop offset="1" stop-color="#1a0d24"/></linearGradient>
- <linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2a55"/><stop offset="1" stop-color="#0d0a22"/></linearGradient>
+ ${LOOK.sky}
+ ${LOOK.riv}
  <radialGradient id="halo"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".6"/><stop offset=".35" stop-color="#ffc861" stop-opacity=".28"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
  <radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/></radialGradient>
  <filter id="ps" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".55"/></filter>
  </defs>`;
  h+=`<rect width="1320" height="2160" fill="url(#sky)"/>`;
- let st='';for(let i=0;i<90;i++){const x=(i*397)%1320,y=(i*211)%900,r=1+(i%3);st+=`<circle class="star" data-i="${i}" cx="${x}" cy="${y}" r="${r}" fill="#fff"/>`}
+ let st='';for(let i=0;i<LOOK.stars;i++){const x=(i*397)%1320,y=(i*211)%900,r=1+(i%3);st+=`<circle class="star" data-i="${i}" cx="${x}" cy="${y}" r="${r}" fill="#fff"/>`}
  h+=`<g id="stars">${st}</g>`;
- h+=`<g id="L_far" filter="url(#ps)"><path d="M0 1120 L120 1010 L260 1080 L420 950 L560 1060 L720 980 L880 1070 L1040 960 L1200 1050 L1320 990 L1320 1300 L0 1300Z" fill="#3a1f4f"/></g>`;
+ h+=`<g id="L_far" filter="url(#ps)"><path d="M0 1120 L120 1010 L260 1080 L420 950 L560 1060 L720 980 L880 1070 L1040 960 L1200 1050 L1320 990 L1320 1300 L0 1300Z" fill="${LOOK.far}"/></g>`;
  h+=`<g id="L_temple" filter="url(#ps)" transform="translate(860 760)">
-  <path d="M60 420 L60 250 Q60 230 80 220 L100 150 Q110 60 130 20 L140 0 L150 20 Q170 60 180 150 L200 220 Q220 230 220 250 L220 420Z" fill="#24123a"/>
-  <rect x="20" y="380" width="240" height="60" fill="#24123a"/><line x1="140" y1="0" x2="140" y2="-70" stroke="#24123a" stroke-width="6"/>
+  <path d="M60 420 L60 250 Q60 230 80 220 L100 150 Q110 60 130 20 L140 0 L150 20 Q170 60 180 150 L200 220 Q220 230 220 250 L220 420Z" fill="${LOOK.temple}"/>
+  <rect x="20" y="380" width="240" height="60" fill="${LOOK.temple}"/><line x1="140" y1="0" x2="140" y2="-70" stroke="${LOOK.temple}" stroke-width="6"/>
   <path id="flag" d="M140 -70 L200 -55 L140 -40Z" fill="#e2512f"/>
   <rect x="118" y="300" width="44" height="70" rx="22" fill="#ffb84d" opacity=".9"/></g>`;
- h+=`<g id="L_mid" filter="url(#ps)"><path d="M0 1240 Q300 1170 660 1215 T1320 1200 L1320 1360 L0 1360Z" fill="#2b1640"/></g>`;
+ h+=`<g id="L_mid" filter="url(#ps)"><path d="M0 1240 Q300 1170 660 1215 T1320 1200 L1320 1360 L0 1360Z" fill="${LOOK.mid}"/></g>`;
  h+=`<rect y="1300" width="1320" height="860" fill="url(#riv)"/>`;
  let sh='';for(let i=0;i<26;i++){sh+=`<rect class="shim" data-i="${i}" x="${(i*173)%1200}" y="${1340+(i*67)%560}" width="${60+(i*37)%120}" height="5" rx="3" fill="#ffc46b" opacity=".35"/>`}
  h+=`<g id="shims">${sh}</g>`;
- h+=`<g id="L_ghat" filter="url(#ps)"><path d="M0 1540 L1320 1500 L1320 2160 L0 2160Z" fill="#3b2233"/><path d="M0 1600 L1320 1565 L1320 1590 L0 1625Z" fill="#4b2c3f"/><path d="M0 1700 L1320 1660 L1320 1685 L0 1725Z" fill="#4b2c3f"/><path d="M0 1810 L1320 1770 L1320 1795 L0 1835Z" fill="#4b2c3f"/></g>`;
+ h+=`<g id="L_ghat" filter="url(#ps)"><path d="M0 1540 L1320 1500 L1320 2160 L0 2160Z" fill="${LOOK.ghat}"/><path d="M0 1600 L1320 1565 L1320 1590 L0 1625Z" fill="${LOOK.step}"/><path d="M0 1700 L1320 1660 L1320 1685 L0 1725Z" fill="${LOOK.step}"/><path d="M0 1810 L1320 1770 L1320 1795 L0 1835Z" fill="${LOOK.step}"/></g>`;
  let dy='';for(let i=0;i<7;i++){const x=120+i*180,y=1525-i*6;dy+=`<g transform="translate(${x} ${y})"><circle class="dglow" r="70" fill="url(#glow)"/><path d="M-30 0 Q0 28 30 0Z" fill="#b8562a"/><path class="fl" d="M0 -4 Q-9 -20 0 -40 Q9 -20 0 -4Z" fill="#ffd35a"/></g>`}
  h+=`<g id="L_diyas">${dy}</g>`;
  h+=`<g id="L_lotus" filter="url(#ps)">${lotus(200,1960,1.25)}${lotus(1120,1990,1.05)}${lotus(660,2060,.9)}</g>`;
@@ -144,6 +150,10 @@ function buildProp(){
   <div class="bub" data-i="2" style="margin-top:14px;font:400 24px Poppins;color:#7a7390">Seen 9:41 AM</div>
   <div class="bub" data-i="3" style="margin:40px 0 0 auto;width:max-content;padding:18px 28px;border-radius:30px 30px 8px 30px;background:#7b5cff;color:#fff;font:800 40px Poppins">typing…</div>
   <div class="bub" data-i="4" style="margin-top:60px;text-align:center;font:800 40px Mukta;color:#17131f">पूरा दिन बस यही बात दिमाग़ में 😞</div></div>`);return}
+ if(t==='seen'){const ms=(D.msgs||[]).map((m,i)=>`<div class="bub" data-i="${i}" style="margin:18px 0 0 auto;width:max-content;max-width:440px;padding:18px 26px;border-radius:30px 30px 8px 30px;background:#7b5cff;color:#fff;font:800 36px Mukta;line-height:1.25">${m}</div>`).join('');const n=(D.msgs||[]).length;
+  p.innerHTML=phone(`<div style="display:flex;align-items:center;gap:16px;padding:14px 30px;background:#fff;border-bottom:2px solid #ece8f5"><div style="width:70px;height:70px;border-radius:35px;background:#2fb38c;display:flex;align-items:center;justify-content:center;font:800 34px Poppins;color:#fff">${(D.chatInitial||'A')}</div><div><div style="font:800 36px Mukta">${D.chatName||''}</div><div style="font:400 24px Poppins;color:#7a7390">${D.chatStatus||''}</div></div></div>
+  <div style="padding:30px 30px">${ms}<div class="bub" data-i="${n}" style="margin-top:12px;text-align:right;font:700 26px Poppins;color:#7b5cff">✓✓ ${D.seenText||'Seen'}</div>
+  <div id="you" style="margin-top:120px;text-align:center;font:800 46px Mukta;color:#17131f">${D.hookText||''}</div></div>`);return}
  if(t==='notifs'){const ns=(D.notifs||[]).map((n,i)=>`<div class="ntf" data-i="${i}" style="margin-top:16px;padding:20px 24px;border-radius:26px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.1);display:flex;gap:18px;align-items:center"><div style="width:76px;height:76px;flex:none;border-radius:20px;background:linear-gradient(135deg,#ffd27a,#ff8fb0);display:flex;align-items:center;justify-content:center;font-size:44px">${n.icon}</div><div><div style="font:800 30px Mukta;color:#17131f">${n.title}</div><div style="font:400 28px Mukta;color:#4a4458;line-height:1.25">${n.text}</div></div></div>`).join('');
   p.innerHTML=phone(`<div style="padding:10px 24px"><div style="text-align:center;font:800 120px Poppins;color:#17131f;margin-top:10px">${D.clock||'9:41'}</div>${ns}<div id="you" style="margin-top:30px;text-align:center;font:800 44px Mukta">${D.hookText||''}</div></div>`);return}
  if(t==='stories'){const st=[['💍','Engaged!'],['🎉','Promoted'],['🏠','New home'],['✈️','Goa trip']];let s='';st.forEach((a,i)=>s+=`<div class="story" data-i="${i}" style="text-align:center;width:118px"><div style="width:110px;height:110px;border-radius:55px;padding:5px;background:conic-gradient(#ff3d6e,#ffb636,#ff3d6e)"><div style="width:100%;height:100%;border-radius:50px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:52px">${a[0]}</div></div><div style="font:700 22px Poppins;margin-top:6px">${a[1]}</div></div>`);
@@ -247,6 +257,8 @@ function animPhone(t,tTurn){
    const sl=document.getElementById('sleep');if(sl){const a=clamp((t-2.6)/0.35);sl.style.opacity=a;sl.style.transform=`scale(${0.8+0.2*back(a)})`}}
  if(h==='chat'){const ts=[0.1,0.7,1.5,2.2,2.9];document.querySelectorAll('.bub').forEach(b=>{const n=+b.dataset.i;const a=clamp((t-ts[n])/0.3);b.style.opacity=a;b.style.transform=`translateY(${(1-eo(a))*30}px) scale(${0.9+0.1*back(a)})`});
    const tb=document.querySelector('.bub[data-i="3"]');if(tb&&t>2.8)tb.style.opacity=clamp(1-(t-2.8)/0.3)}
+ if(h==='seen'){const n=(D.msgs||[]).length;document.querySelectorAll('.bub').forEach(b=>{const i=+b.dataset.i;const a=clamp((t-0.1-i*0.45)/0.3);b.style.opacity=a;b.style.transform=`translateY(${(1-eo(a))*30}px) scale(${0.9+0.1*back(a)})`});
+   const y=document.getElementById('you');if(y){const a=clamp((t-0.5-(n+1)*0.45)/0.35);y.style.opacity=a;y.style.transform=`scale(${0.6+0.4*back(a)})`}}
  if(h==='notifs'){document.querySelectorAll('.ntf').forEach(s=>{const n=+s.dataset.i;const a=clamp((t-0.2-n*0.55)/0.3);s.style.opacity=a;s.style.transform=`translateY(${(1-eo(a))*-40}px) scale(${0.92+0.08*back(a)})`});
    const y=document.getElementById('you');if(y){const a=clamp((t-0.4-(D.notifs||[]).length*0.55)/0.35);y.style.opacity=a;y.style.transform=`scale(${0.6+0.4*back(a)})`}}
  if(h==='stories'){document.querySelectorAll('.story').forEach(s=>{const n=+s.dataset.i;const a=clamp((t-n*0.25)/0.3);s.style.opacity=a;s.style.transform=`scale(${back(a)})`});

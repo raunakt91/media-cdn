@@ -25,7 +25,7 @@ def env(n, a=0.005, d=1.0):
     t = np.arange(n) / SR
     return np.minimum(t / a, 1) * np.exp(-t / d)
 
-def tanpura(T, f0=138.6):
+def tanpura(T, f0=138.6, step=0.95):
     n = int(T * SR); out = np.zeros(n + SR * 4, np.float32)
     seq = [f0 * 1.5 / 2, f0, f0, f0 / 2]
     t = 0.0; k = 0
@@ -34,7 +34,7 @@ def tanpura(T, f0=138.6):
         s = sum((0.6 / h) * np.sin(2 * np.pi * f * h * tt + h) * np.exp(-tt / (1.6 + 0.25 * h)) for h in range(1, 14))
         s *= np.minimum(tt / 0.01, 1)
         i0 = int(t * SR); out[i0:i0 + m] += s.astype(np.float32)
-        t += 0.95; k += 1
+        t += step; k += 1
     tt = np.arange(len(out)) / SR
     pad = 0.25 * (np.sin(2 * np.pi * f0 / 2 * tt) + 0.6 * np.sin(2 * np.pi * f0 * 0.75 * tt)) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.1 * tt))
     out += pad.astype(np.float32)
@@ -90,7 +90,7 @@ def mix(r, L, T):
     place(fx, bell(523), tSk - 0.3, 0.6)
     place(fx, whoosh(0.4), tEnd - 0.15, 0.5)
     # music bed with ducking
-    mus = tanpura(n / SR)
+    mus = tanpura(n / SR, r.get("music_f0", 138.6), r.get("music_step", 0.95))
     vact = np.convolve((np.abs(voice) > 0.02).astype(np.float32), np.ones(int(SR * 0.25)) / (SR * 0.25), "same")
     gain = 0.20 - 0.11 * np.clip(vact * 3, 0, 1)
     sk_zone = np.zeros(n, np.float32); sk_zone[int(tSk * SR) - int(SR * .6):int((tSk + k["sk"]["dur"]) * SR)] = 1
@@ -120,7 +120,7 @@ if __name__ == "__main__":
         for l in L:
             if l["k"] == "turn": l["flash"] = ex["flash"]
             if l["k"] == "end": l["opts"] = ex["opts"]
-        data = dict(id=r["id"], verse=r["verse"], hook=r["hook"], slotAnswer=ex["slot"], lines=L, total=T, notifs=r.get("notifs"), hookText=r.get("hookText"), clock=r.get("clock"))
+        data = dict(id=r["id"], verse=r["verse"], hook=r["hook"], slotAnswer=ex["slot"], lines=L, total=T, notifs=r.get("notifs"), hookText=r.get("hookText"), clock=r.get("clock"), look=r.get("look"), msgs=r.get("msgs"), chatName=r.get("chatName"), chatInitial=r.get("chatInitial"), chatStatus=r.get("chatStatus"), seenText=r.get("seenText"))
         print(r["id"], f"{T:.1f}s")
         a = mix(r, L, T)
         json.dump(data, open(f"{B}/tmp/{r['id']}.json", "w"), ensure_ascii=False)

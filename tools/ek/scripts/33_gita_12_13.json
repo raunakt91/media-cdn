@@ -1,0 +1,80 @@
+{
+ "id": "33_gita_12_13",
+ "date": "2026-12-30",
+ "verse": "12.13",
+ "hook": "seen",
+ "look": "dawn",
+ "music_f0": 155.6,
+ "music_step": 1.25,
+ "clock": "16:12",
+ "chatName": "पुराना दोस्त",
+ "chatInitial": "R",
+ "chatStatus": "last seen 3 days ago",
+ "msgs": [
+  "Happy birthday यार! 🎂",
+  "इस संडे मिलें? बहुत दिन हो गए 🙂"
+ ],
+ "seenText": "Seen · 3 दिन पहले",
+ "hookText": "जवाब: कुछ नहीं।",
+ "lines": [
+  {
+   "k": "hook",
+   "hi": "सुनो। मैसेज seen, तीन दिन से। जवाब नहीं।",
+   "en": "Listen. Seen for three days. No reply."
+  },
+  {
+   "k": "q",
+   "hi": "अब मन क्या करे? सोचो।",
+   "en": "Now what should the mind do? Think."
+  },
+  {
+   "k": "fake",
+   "hi": "हम सोचते हैं: या ग़ुस्से में ब्लॉक कर दो, या मन में गाँठ बाँध लो।",
+   "en": "We think: either block them in anger, or hold a grudge inside.",
+   "strike": [
+    "ग़ुस्से में ब्लॉक",
+    "मन में गाँठ"
+   ]
+  },
+  {
+   "k": "turn",
+   "hi": "पर गीता कुछ और कहती है।",
+   "en": "But the Gita says something else."
+  },
+  {
+   "k": "reveal",
+   "hi": "किसी के लिए द्वेष नहीं; मन में मित्रता और करुणा।",
+   "en": "No ill-will toward anyone; friendliness and compassion in the heart.",
+   "word": "द्वेष नहीं, करुणा"
+  },
+  {
+   "k": "reveal",
+   "hi": "गीता कहती है: अहंकार छोड़ो, क्षमा रखो।",
+   "en": "The Gita says: drop the ego, keep forgiveness.",
+   "word": "न अहंकार, क्षमा"
+  },
+  {
+   "k": "sk",
+   "sa": "निर्ममो निरहंकारः समदुःखसुखः क्षमी",
+   "tr": "nirmamo nirahaṅkāraḥ sama-duḥkha-sukhaḥ kṣamī",
+   "hi": "जो ममता और अहंकार से रहित है, सुख-दुःख में सम है और क्षमावान है।",
+   "en": "Free from 'mine' and from ego, even in sorrow and joy, and forgiving."
+  },
+  {
+   "k": "end",
+   "hi": "seen देखकर तुम्हारा पहला रिएक्शन?",
+   "en": "Your first reaction when you see 'Seen'?",
+   "send": "यह उस दोस्त को भेजें जो 'seen' देखकर पूरा दिन सोचता रहता है।",
+   "send_en": "Send this to the friend who overthinks a 'Seen' all day.",
+   "tease": "कल का वीडियो: 'साल ख़त्म, लगता है कुछ नहीं किया, तो?'",
+   "tease_en": "Tomorrow's video: 'The year is ending and it feels like I did nothing?'"
+  }
+ ],
+ "flash": "गीता का<br>जवाब",
+ "slot": "न द्वेष, न अहंकार",
+ "opts": [
+  "😤 ब्लॉक",
+  "😞 गाँठ",
+  "🙂 क्षमा"
+ ]
+}
